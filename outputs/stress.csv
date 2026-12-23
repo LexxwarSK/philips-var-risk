@@ -1,0 +1,14 @@
+Scenario,Type,Move,Detail
+"Guidance cut, dollar flat",Hypothetical,-0.15000000000000002,"Share -15%, EUR/USD +0%"
+Guidance cut and euro down 3%,Hypothetical,-0.1755,"Share -15%, EUR/USD -3%"
+New US tariffs on EU medtech,Hypothetical,-0.118,"Share -10%, EUR/USD -2%"
+"Euro falls 5%, share flat",Hypothetical,-0.050000000000000044,"Share +0%, EUR/USD -5%"
+New product recall,Hypothetical,-0.25,"Share -25%, EUR/USD +0%"
+COVID crash,Period replay,-0.3131043575032736,2020-02-19 to 2020-03-23
+Recall and profit warnings,Period replay,-0.7467682465135803,2021-06-11 to 2022-10-13
+Tariff shock,Period replay,-0.1276167511402828,2025-04-02 to 2025-04-08
+China sales warning,One-day replay,-0.15945692793473443,28 Oct 2024
+Profit warning and wider recall,One-day replay,-0.14650505319111407,12 Jan 2022
+EUR 1.3bn write-down,One-day replay,-0.116700300310553,12 Oct 2022
+"Weak 2025 outlook, China",One-day replay,-0.11515375630149471,19 Feb 2025
+FDA inspection findings,One-day replay,-0.11465770547336218,15 Nov 2021

@@ -1,0 +1,19 @@
+date,direction,category,label,detail,source
+2024-10-28,down,Company,China sales warning,Full-year sales outlook cut after demand in China fell,https://www.philips.com/about/news-and-insights/results-press-release/philips-third-quarter-results-2024
+2022-01-12,down,Company,Profit warning and wider recall,Parts shortages hit Q4 profit; recall provision raised,https://www.philips.com/about/news-and-insights/press-release/philips-provides-update-on-its-financial-performance-in-q4-2021
+2022-10-12,down,Company,EUR 1.3bn write-down,Q3 profit warning and goodwill impairment in sleep care,https://www.philips.com/about/news-and-insights/press-release/philips-provides-update-on-its-financial-performance-in-q3-2022
+2025-02-19,down,Company,"Weak 2025 outlook, China",Q4 2024 sales missed; China expected to shrink in 2025,https://www.medtechdive.com/news/philips-sales-struggles-china-2025/740303/
+2021-11-15,down,Company,FDA inspection findings,First session after the FDA published its Respironics plant report,https://www.raps.org/resource/fda-inspection-turns-up-more-problems-for-philips.html
+2022-04-25,down,Company,"DOJ subpoena, recall costs",Q1 results: extra recall provision and a US subpoena,https://www.medtechdive.com/news/philips-recall-doj-subpoena-q1-results/622599/
+2020-03-16,down,Market,COVID crash,S&P 500 fell 12.0% the same day,data/prices.csv
+2022-06-16,down,Company,UBS downgrade to sell,Broker downgrade on a day when the S&P 500 lost 3.3%,https://www.tradingsat.com/philips-kon-NL0000009538/actualites/philips-kon-philips-degrade-a-vendre-par-ubs-1023667.html
+2020-03-09,down,Market,COVID and oil shock,S&P 500 fell 7.6% the same day,data/prices.csv
+2020-03-12,down,Market,COVID crash,S&P 500 fell 9.5% the same day,data/prices.csv
+2024-04-29,up,Company,Recall lawsuits settled,"USD 1.1bn settlement, far below analyst fears",https://www.philips.com/about/news-and-insights/results-press-release/philips-first-quarter-results-2024
+2023-04-24,up,Company,"Q1 beat, legal provision",Results beat forecasts; EUR 575m set aside for US lawsuits,https://www.philips.com/about/news-and-insights/results-press-release/philips-first-quarter-results-2023
+2024-07-29,up,Company,Orders return to growth,Q2 beat; orders up 9%,https://www.philips.com/about/news-and-insights/results-press-release/philips-second-quarter-results-2024
+2022-11-10,up,Market,US inflation relief rally,S&P 500 rose 5.5% the same day,data/prices.csv
+2026-02-10,up,Company,Margin outlook beats,Q4 2025 results and new 2026-2028 targets,https://www.philips.com/about/news-and-insights/results-press-release/philips-fourth-quarter-results-2025
+2025-04-09,up,Market,US tariff pause,S&P 500 rose 9.5% after Amsterdam had closed,data/prices.csv
+2025-07-29,up,Company,2025 margin outlook raised,Tariff hit smaller than feared,https://www.philips.com/about/news-and-insights/results-press-release/philips-second-quarter-results-2025
+2026-11-04,up,Company,Second day of Q3 rally,"Q3 beat and a US recall settlement in principle, both on 3 Nov",https://www.sec.gov/Archives/edgar/data/313216/000162828026069119/a2026q3-philipsquarterlyen.htm
