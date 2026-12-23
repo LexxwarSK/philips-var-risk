@@ -2,6 +2,8 @@
 
 A Value-at-Risk project on **Koninklijke Philips N.V.** (NYSE: PHG): nine risk models, a six-year backtest, a Streamlit dashboard and an Excel model with live formulas.
 
+**Live dashboard:** https://philips-var-risk.streamlit.app
+
 > **Question:** Can VaR be trusted when the main danger is news, not everyday volatility?
 
 ![Dashboard](docs/dashboard.png)

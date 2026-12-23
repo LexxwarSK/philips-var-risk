@@ -21,6 +21,7 @@ table.score{width:100%;border-collapse:collapse;font-size:.92rem;background:#121
 .wrap{overflow-x:auto}
 .ok{color:#2fce7e;font-weight:600}.no{color:#ff7b7b;font-weight:600}
 .stTabs [data-baseweb=tab]{font-size:1rem}
+@media(max-width:1200px){[data-testid=stHorizontalBlock]{flex-wrap:wrap}[data-testid=stColumn]{min-width:100%}}
 </style>""", unsafe_allow_html=True)
 
 

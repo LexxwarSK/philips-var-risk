@@ -21,9 +21,9 @@ def _style(fig, t, height=420, title=None, legend=True, **kw):
     fig.update_layout(
         height=height, paper_bgcolor=t["bg"], plot_bgcolor=t["bg"], showlegend=legend,
         font=dict(family="Inter, Segoe UI, Arial, sans-serif", size=13, color=t["muted"]),
-        margin=dict(l=24, r=24, t=64 if title else 30, b=30),
+        margin=dict(l=24, r=24, t=56 if title else 30, b=78 if legend else 30),
         hoverlabel=dict(bgcolor=t["bg"], font=dict(color=t["ink"]), bordercolor=t["grey"]),
-        legend=dict(orientation="h", y=1.0, yanchor="bottom", x=1, xanchor="right",
+        legend=dict(orientation="h", yref="container", y=.01, yanchor="bottom", x=0, xanchor="left",
                     bgcolor="rgba(0,0,0,0)"), **kw)
     if title:
         fig.update_layout(title=dict(text=title, x=0.01, y=0.97, yanchor="top",
@@ -271,7 +271,7 @@ def probability_cloud(paths, position, level, t=DARK, title=None):
     f.add_scatter(x=days, y=q, mode="lines+markers", line=dict(color=t["orange"], width=2.5), marker=dict(size=8),
                   name=f"{level:.1%} VaR".replace(".0%", "%"), hovertemplate="Day %{x}: $%{y:,.0f}<extra>VaR</extra>")
     _style(f, t, 468, title)
-    f.update_layout(legend=dict(y=-.2, yanchor="top", x=0, xanchor="left"))
+    f.update_layout(margin_b=100)
     f.update_xaxes(title="Trading days from now", dtick=1 if len(days) < 13 else 2)
     f.update_yaxes(tickformat="$,.0f")
     return f
